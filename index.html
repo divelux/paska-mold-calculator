@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paska Mold Calculator: how many paper molds your Easter bread dough fills</title>
+<meta name="description" content="Free calculator: enter your paska, kulich or panettone dough weight and get how many 8, 12 or 15 oz paper molds it fills, with bake times at 350°F.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="pmc">
+<main class="pmc-wrap">
+<h1>Paska Mold Calculator</h1>
+<p class="pmc-lead">Weigh your dough after the first rise, enter it below, and see how many paper molds it fills for paska, kulich or panettone.</p>
+
+<form id="pmc-form" class="pmc-card" onsubmit="return false">
+  <label>Dough weight
+    <span class="pmc-row"><input id="pmc-w" type="number" min="0" step="10" value="1500" inputmode="decimal">
+    <select id="pmc-u"><option value="g">grams</option><option value="oz">ounces</option><option value="lb">pounds</option></select></span>
+  </label>
+  <label>Reserve for a braided top or decoration (optional)
+    <span class="pmc-row"><input id="pmc-r" type="number" min="0" step="10" value="0" inputmode="decimal"><span class="pmc-unit" id="pmc-ru">g</span></span>
+  </label>
+  <fieldset><legend>Mold size</legend>
+    <label class="pmc-radio"><input type="radio" name="pmc-s" value="all" checked> Compare all sizes</label>
+    <label class="pmc-radio"><input type="radio" name="pmc-s" value="mix"> Mix: as many 15 oz as fit, the rest in 8 oz</label>
+  </fieldset>
+</form>
+
+<section class="pmc-card" aria-live="polite" id="pmc-out"></section>
+
+<section class="pmc-card pmc-notes">
+<h2>How the numbers work</h2>
+<table>
+<thead><tr><th>Mold</th><th>Size (W × H)</th><th>Dough per mold</th><th>Bake at 350°F (175°C)</th></tr></thead>
+<tbody>
+<tr><td>8 oz</td><td>3.5″ × 3.4″</td><td>250 g (9 oz)</td><td>25–30 min</td></tr>
+<tr><td>12 oz</td><td>4.3″ × 3.4″</td><td>370 g (13 oz)</td><td>35–40 min</td></tr>
+<tr><td>15 oz</td><td>5.1″ × 3.4″</td><td>470 g (16.5 oz)</td><td>40–50 min</td></tr>
+</tbody></table>
+<ul>
+<li>A ball of dough this size fills the paper mold one third to one half of the way.</li>
+<li>Proof until the dough is about three quarters up the mold, then bake. It domes over the rim in the oven.</li>
+<li>Done when the center reads 190°F (88°C) on an instant-read thermometer.</li>
+<li>Leftover dough under one mold's worth can go into an 8 oz mini, or be shaped into decoration.</li>
+</ul>
+<p class="pmc-made">Made by DIVELUX (<a href="https://paskamolds.com/">paskamolds.com</a>) — paper baking molds for Easter paska, kulich and panettone in 8, 12 and 15 oz.
+Full calculator with recipe presets: <a href="https://paskamolds.com/calculator/">paskamolds.com/calculator</a>.</p>
+</section>
+</main>
+<script src="calc.js"></script>
+</body>
+</html>
